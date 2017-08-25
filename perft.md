@@ -27,6 +27,21 @@ See https://chessprogramming.wikispaces.com/Perft+Results for details.
 Daniel S. [Abdi 2013], *Monte carlo methods for estimating game tree size*.
 (Wish there was a table of actual peft vs. MC estimate for chess.)
 
+In 2013, Peter Österlund, who is the lead developer on the Droidfish app, gave a
+good [estimate](http://talkchess.com/forum/viewtopic.php?topic_view=threads&p=514810&t=47740)
+for perft(15):
+
+```
+mean  : 2.0150985437710440e+21
+stddev: 0.0000017422002093e+21
+``` 
+> This corresponds to approximately 1.34e12 random walks.
+
+For an estimator, that's still a lot of computing!
+What is the best statistical fit between the exponent n (e.g. 21) and depth d (e.g. 15)
+to obtain a rough expression for perft(n) in terms of d?
+
+
 ---
 
 Revision date : 2017-08-25
