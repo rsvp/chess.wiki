@@ -39,7 +39,7 @@ stddev: 0.0000017422002093e+21
 
 For an estimator, that's still a lot of computing!
 What is the best statistical fit between the exponent n (e.g. 21) and depth d (e.g. 15)
-to obtain a rough expression for perft(n) in terms of d?
+to obtain a rough expression for perft(d)?
 
 
 ---
