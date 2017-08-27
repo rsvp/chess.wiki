@@ -38,13 +38,43 @@ stddev: 0.0000017422002093e+21
 > This corresponds to approximately 1.34e12 random walks.
 
 For an estimator, that's still a lot of computing!
+
+## Functional model
+
 What is the best statistical fit between the exponent n (e.g. 21) and depth d (e.g. 15)
-to obtain a rough expression for perft(d)?
+to obtain a rough expression for perft(d)? 
+
+```
+def perft( d, b=1.482020089256456, c=-0.95940122737613365 ):
+    '''Chess perft(d) given depth d and estimated regression parameters.'''
+    return 10**((b*d) + c)
+```
+
+This Python function gives excellent results: see https://git.io/perft for details.
+It predicts the following, given depth d:
+
+```
+16 5.66135255176e+22
+17 1.71767221265e+24
+18 5.21147164591e+25
+19 1.58117692748e+27
+20 4.79734064746e+28
+21 1.45552827693e+30
+22 4.41611868038e+31
+23 1.33986433025e+33
+24 4.06519061962e+34
+25 1.23339165025e+36
+26 3.74214915177e+37
+27 1.13537985045e+39
+28 3.44477826119e+40
+29 1.04515658473e+42
+30 3.17103802855e+43
+```
 
 
 ---
 
-Revision date : 2017-08-25
+Revision date : 2017-08-27
 
 [Abdi 2013]: https://027cfdf8-a-62cb3a1a-s-sites.googlegroups.com/site/dshawul/perft.pdf?attachauth=ANoY7cp88SwJzFJ4zasjad22vZvxe0vAFSMaNvQa67aDErtLhoKG0TXKtygM9UOXuDLcVzqEkXdwuqo4Ic8whVeRn3lqKmpS5TyKJHp4J1YCu_7v-WHJ4OXSgZtFF_ztzY2P78r4KYNQMIHffkHHQJhp0fH1IGQiQSnas24Bg_cre_04PSVhOlRa5bNCug8BtcUoAI8X1XGh&attredirects=0
 
