@@ -17,8 +17,8 @@ World Champion (from 1894 to 1921, and notable mathematician) **Emanuel Lasker**
 - Rook = 500 (on average)
 - Queen = 850
 
-However, Lasker adjusted some values depending on the starting positions. 
-Pawns near the center, and bishops/rooks on the kingside are worth more:
+However, Lasker adjusted some values *depending on the starting positions*. 
+Pawns near the center, also bishops and rooks on the kingside, are worth more:
 
 - d/e-file pawn = 150 points
 - a/h-file pawn = 50 points
@@ -27,13 +27,13 @@ Pawns near the center, and bishops/rooks on the kingside are worth more:
 - a-file rook = 450 points
 - h-file rook = 525 points.
 
-Lasker, in his book *Chess Manual*, gave these relative values for the early part of the game:
+Lasker, in his book ***Chess Manual***, gave these *relative values for the early part of the game*:
 
 - Rook pawn: 50
 - Knight pawn: 125
 - Bishop pawn: 150
 - Central pawn: 200
-- Knight: 450
+- Knight: 450 (either queenside or kingside)
 - Queen bishop: 450
 - King bishop: 500
 - Queen rook: 600
