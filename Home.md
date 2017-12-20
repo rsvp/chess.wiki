@@ -42,3 +42,17 @@ Lasker, in his book ***Chess Manual***, gave these *relative values for the earl
 
 Source and other evaluations: http://chess.wikia.com/wiki/Centipawn
 
+### Evaluation and score in chess engines
+
+The score is usually scaled to units of *centipawns*. 
+A positive value means white is winning. 
+A negative value means black is winning. 
+
+For the [Stockfish engine](http://support.stockfishchess.org/home), 
+the score is an aggregate of various factors such as material, pawn structure, 
+space advantage, mobility, two-bishops, king safety, etc. 
+It is not a matter of just arithmetic material accounting of relative values.
+The reported score is a computational approximation given the state of the board 
+and the *evaluation of best possible moves* --
+for details, see https://chessprogramming.wikispaces.com/Evaluation
+
