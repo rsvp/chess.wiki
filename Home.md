@@ -40,7 +40,7 @@ Lasker, in his book ***Chess Manual***, gave these *relative values for the earl
 - King rook: 700
 - Queen: 1,100
 
-Source and other evaluations: http://chess.wikia.com/wiki/Centipawn
+Source, and other alternative valuations: http://chess.wikia.com/wiki/Centipawn
 
 ### Evaluation and score in chess engines
 
@@ -56,3 +56,6 @@ The reported score is a computational approximation given the state of the board
 and the *evaluation of best possible moves* --
 for details, see https://chessprogramming.wikispaces.com/Evaluation
 
+---
+
+Shortcut to his page: https://git.io/chesswik | Last update : 2017-12-20
