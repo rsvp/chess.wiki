@@ -45,6 +45,8 @@ Source, and other alternative valuations: http://chess.wikia.com/wiki/Centipawn
 ### Evaluation and score in chess engines
 
 The score is usually scaled to units of *centipawns*. 
+So the first-move advantage for white might be expressed as 20 centipawns,
+however, for readability it is frequently written in decimal format, e.g. +0.20.
 A positive value means white is winning. 
 A negative value means black is winning. 
 
