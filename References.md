@@ -11,6 +11,7 @@
         - Move Squares: squares that a piece moved from
         - Capture Squares: squares where a capture occurred
         - Checking Squares: squares where the move resulted in a check
+    - Source code: [parse PGN files and extract statistics](https://github.com/ebemunk/pgnstats), d3.js [chess-dataviz](https://github.com/ebemunk/chess-dataviz)
 
 ---
 
