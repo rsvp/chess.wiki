@@ -9,4 +9,4 @@
 
 ---
 
-Shortcut to his page: https://git.io/chessref / Last update : 2017-12-28
+Shortcut to his page: https://git.io/chessref | Last update : 2017-12-28
