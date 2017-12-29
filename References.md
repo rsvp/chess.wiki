@@ -13,6 +13,11 @@
         - Checking Squares: squares where the move resulted in a check
     - Source code: [parse PGN files and extract statistics](https://github.com/ebemunk/pgnstats), d3.js [chess-dataviz](https://github.com/ebemunk/chess-dataviz)
 
+
+## Artificial Intelligence
+
+- AlphaZero vs. Stockfish 2017, [Self-play Reinforcement Learning masters Chess](https://compute.quora.com/Self-play-Reinforcement-Learning-masters-Chess)
+
 ---
 
 Shortcut to his page: https://git.io/chessref | Last update : 2017-12-28
