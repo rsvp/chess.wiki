@@ -18,6 +18,15 @@
 
 - AlphaZero vs. Stockfish 2017, [Self-play Reinforcement Learning masters Chess](https://compute.quora.com/Self-play-Reinforcement-Learning-masters-Chess)
 
+## Net resources
+
+- [Lichess.org REST API](https://github.com/ornicar/lila#http-api) use curl to retrieve info by https URL.
+
+## Books
+
+- Karsten Müller, *Fundamental Chess Endgames*, excellent if you find Dvoretsky to be too heavy (Magnus Carlsen uses it in his studies). 
+
+
 ---
 
 Shortcut to his page: https://git.io/chessref | Last update : 2017-12-28
