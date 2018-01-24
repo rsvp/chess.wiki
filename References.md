@@ -17,7 +17,7 @@
 ## Artificial Intelligence
 
 - AlphaZero vs. Stockfish 2017, [Self-play Reinforcement Learning masters Chess](https://compute.quora.com/Self-play-Reinforcement-Learning-masters-Chess)
-    - Superb YouTube commentaries by [ChessNetwork](https://www.youtube.com/watch?v=0g9SlVdv1PY&list=PLQsLDm9Rq9bEvlHwbsWlt5sta3M2t0aGe)
+    - Superb YouTube commentaries by [Jerry, aka ChessNetwork](https://www.youtube.com/watch?v=0g9SlVdv1PY&list=PLQsLDm9Rq9bEvlHwbsWlt5sta3M2t0aGe)
 
 ## Net resources
 
