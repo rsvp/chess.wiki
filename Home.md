@@ -40,6 +40,29 @@ Lasker, in his book ***Chess Manual***, gave these *relative values for the earl
 - King rook: 700
 - Queen: 1,100
 
+
+### Renormalized centipawn measure
+
+By setting the average pawn value to be 100, we can renormalize 
+Lasker measures as follows:
+
+- Rook pawn: 38
+- Knight pawn: 95
+- Bishop pawn: 115
+- Central pawn: 153
+- Knight: 344 (either queenside or kingside)
+- Queen bishop: 344
+- King bishop: 382
+- Queen rook: 458
+- King rook: 534
+- Queen: 840
+
+Kingside bishop and rook are worth about 14% more than their queenside counterparts. 
+
+Statistically for castling, prob(O-O)=79% whereas prob(O-O-O)=9%, 
+so prob(no_castling)=12% -- see https://blog.ebemunk.com/a-visual-look-at-2-million-chess-games -- 
+interestingly, White and Black will castle on the same side 69% of the time.
+
 Source, and other alternative valuations: http://chess.wikia.com/wiki/Centipawn
 
 ### Evaluation and score in chess engines
