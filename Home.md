@@ -17,17 +17,7 @@ World Champion (from 1894 to 1921, and notable mathematician) **Emanuel Lasker**
 - Rook = 500 (on average)
 - Queen = 850
 
-However, Lasker adjusted some values *depending on the starting positions*. 
-Pawns near the center, also bishops and rooks on the kingside, are worth more:
-
-- d/e-file pawn = 150 points
-- a/h-file pawn = 50 points
-- c-file bishop = 350 points
-- f-file bishop = 375 points
-- a-file rook = 450 points
-- h-file rook = 525 points.
-
-Lasker, in his book ***Chess Manual***, gave these *relative values for the early part of the game*:
+Lasker, in his book ***Chess Manual***, gave more precise *relative values for the early part of the game*:
 
 - Rook pawn: 50
 - Knight pawn: 125
@@ -41,7 +31,7 @@ Lasker, in his book ***Chess Manual***, gave these *relative values for the earl
 - Queen: 1,100
 
 
-### Renormalized centipawn measure
+#### Renormalized centipawn measure
 
 By setting the average pawn value to be 100, we can renormalize 
 Lasker measures as follows:
@@ -59,11 +49,11 @@ Lasker measures as follows:
 
 Kingside bishop and rook are worth about 14% more than their queenside counterparts. 
 
-Statistically for castling, prob(O-O)=79% whereas prob(O-O-O)=9%, 
+Statistically for **castling**, prob(O-O)=79% whereas prob(O-O-O)=9%, 
 so prob(no_castling)=12% -- see https://blog.ebemunk.com/a-visual-look-at-2-million-chess-games -- 
 interestingly, White and Black will castle on the same side 69% of the time.
 
-Source, and other alternative valuations: http://chess.wikia.com/wiki/Centipawn
+For other alternative valuations, see: http://chess.wikia.com/wiki/Centipawn
 
 ### Evaluation and score in chess engines
 
@@ -83,4 +73,4 @@ for details, see https://chessprogramming.wikispaces.com/Evaluation
 
 ---
 
-Shortcut to his page: https://git.io/chesswik | Last update : 2017-12-20
+Shortcut to his page: https://git.io/chesswik | Last update : 2018-02-10
