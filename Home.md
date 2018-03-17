@@ -71,6 +71,15 @@ The reported score is a computational approximation given the state of the board
 and the *evaluation of best possible moves* --
 for details, see https://chessprogramming.wikispaces.com/Evaluation
 
+### Probability of piece move
+
+![chess-prob-piece-move](https://i.imgur.com/ZJ9HzBA.png)  
+
+This chart show the probability of a move type being seen on any given turn. 
+A typical game has an average move length of 40.77. 
+
+Detail images for World Champions: https://imgur.com/a/ydIt8 
+
 ---
 
-Shortcut to his page: https://git.io/chesswik | Last update : 2018-02-10
+Shortcut to his page: https://git.io/chesswik | Last update : 2018-03-17
